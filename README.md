@@ -1,3 +1,34 @@
+# YouTube Downloader Frontend
+
+**This frontend is for learning purposes and experimentation by developers and staff.**
+
+## Overview
+This is the React/Next.js frontend for the YouTube Downloader project. It provides a simple and modern user interface for interacting with the FastAPI backend, allowing users to search for YouTube videos, select quality, and download them.
+
+## Features
+- Search and preview YouTube videos
+- Display available video qualities and metadata
+- Download selected video quality via backend API
+- Responsive and user-friendly design
+
+## Technologies Used
+- React
+- Next.js
+- TypeScript
+- Tailwind CSS (if used)
+
+## Disclaimer
+**This project is strictly for educational and internal staff use.**
+Do not use this tool for any commercial or copyright-infringing activities. Always respect YouTube's Terms of Service and copyright laws.
+
+## Getting Started
+1. Install dependencies: `npm install`
+2. Start the development server: `npm run dev`
+3. Access the frontend at `http://localhost:3000`
+
+## License
+This code is provided as-is for learning and staff development. No warranty or support is provided.
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
